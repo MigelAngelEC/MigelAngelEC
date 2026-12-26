@@ -43,7 +43,7 @@ Offline novel-writing app that keeps every draft as a Git snapshot. The AI stays
 <img src="https://maecly.com/products/gaming-toggles.png" width="40" height="40" alt="Gaming Toggles for PC icon"><br>
 <b><a href="https://gaming-toggles.maecly.com/">Gaming Toggles for PC</a></b> <sub>· stable · MIT</sub><br>
 Stream Deck plugin with seven Windows 11 gaming controls on your keys: Game Mode, pointer precision, power plan A/B and more.<br>
-<img src="https://img.shields.io/badge/Elgato%20Marketplace-324%20(Oct%2024%2C%202026)-107C10?style=flat-square" alt="324 Elgato Marketplace downloads as of Oct 24, 2026">
+<img src="https://img.shields.io/badge/Elgato%20Marketplace-579%20(Dec%2025%2C%202026)-107C10?style=flat-square" alt="579 Elgato Marketplace downloads as of Dec 25, 2026">
 <a href="https://github.com/MAECLY/gaming-toggles">source</a>
 </td>
 </tr>
